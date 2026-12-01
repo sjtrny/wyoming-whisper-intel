@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM intel/oneapi-basekit:latest
+FROM intel/oneapi-basekit@sha256:79a5e333ff6f773793d124b78047001c51cbcd53035e5100313abf2f771af95a
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # --- build whisper.cpp (Intel oneAPI SYCL) ---
 WORKDIR /whisper.cpp
 RUN git clone https://github.com/ggml-org/whisper.cpp.git . \
- && git reset --hard v1.9.5 \
+ && git reset --hard v1.9.6 \
  && cmake -B build \
       -DGGML_SYCL=ON \
       -DGGML_SYCL_F16=ON \
