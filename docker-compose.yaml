@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   wyoming-whisper:
-    image: ghcr.io/sjtrny/wyoming-whisper-intel:release
+    image: ghcr.io/malrogers7/wyoming-whisper-intel:release
     # Local build
     # build:
     #   context: .
