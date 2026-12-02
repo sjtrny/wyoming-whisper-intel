@@ -9,7 +9,7 @@ Minimal docker compose config below
 ```
 services:
   wyoming-whisper:
-    image: ghcr.io/sjtrny/wyoming-whisper-intel:release
+    image: ghcr.io/malrogers7/wyoming-whisper-intel:latest
     devices:
       - "/dev/dri/renderD129:/dev/dri/renderD129:rwm"
     ports:
