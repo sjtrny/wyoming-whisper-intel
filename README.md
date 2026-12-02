@@ -1,8 +1,8 @@
-# wyoming-whisper-intel
+# Wyoming Whisper Intel
 
-Docker container for wyoming and whisper on intel GPUs. It is built on the intel/oneapi-basekit container.
+Docker container for Wyoming and Whisper on Intel GPUs. It is built on the Intel/oneapi-basekit container.
 
-Forked from https://github.com/sjtrny/wyoming-whisper-intel
+Forked from https://github.com/sjtrny/wyoming-whisper-intel. The only difference is to add the 'initial prompt' which helps the model be more accurate.
 
 ## Instructions
 
