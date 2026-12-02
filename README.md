@@ -2,6 +2,8 @@
 
 Docker container for wyoming and whisper on intel GPUs. It is built on the intel/oneapi-basekit container.
 
+Forked from https://github.com/sjtrny/wyoming-whisper-intel
+
 ## Instructions
 
 Minimal docker compose config below
@@ -22,6 +24,7 @@ services:
       WHISPER_BEAM_SIZE: "5"
       WHISPER_HTTP_HOST: "127.0.0.1"
       WHISPER_HTTP_PORT: "8910"
+      WHISPER_INITIAL_PROMPT: "glossary"
       WYOMING_URI: "tcp://0.0.0.0:7891"
     restart: unless-stopped
 ```
